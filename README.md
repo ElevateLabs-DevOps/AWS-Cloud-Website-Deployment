@@ -123,3 +123,13 @@ Successfully implemented an automated website deployment pipeline using GitHub A
 - Implement Docker-based application deployment.
 - Configure deployment notifications.
 - Explore monitoring and logging solutions.
+
+ ## Conclusion
+
+This project provided practical experience in implementing a CI/CD pipeline using GitHub Actions and AWS EC2. It demonstrates how source code can be retrieved from GitHub and automatically deployed to a cloud-hosted web server, reducing manual deployment effort.
+
+## Author
+
+Vinay Jonnadula
+
+Aspiring DevOps and Cloud Engineer
